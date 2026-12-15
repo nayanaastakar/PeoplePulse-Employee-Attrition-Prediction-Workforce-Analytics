@@ -48,10 +48,3 @@ Open **http://localhost:8501** (or `--server.port 8502` if port 8501 is busy).
 ### 7. ClickUp – Database Development Tasks
 ![ClickUp Database Tasks](pp_07_database_tasks.png)
 
-## 📚 Documentation
-- [Project Report](docs/PROJECT_REPORT.md)
-- [Requirements Specification](docs/REQUIREMENTS_SPECIFICATION.md)
-- [System Design Report](docs/SYSTEM_DESIGN_REPORT.md)
-- [Model Evaluation Report](docs/MODEL_EVALUATION_REPORT.md)
-- [SDLC Audit Report (8-Week Timeline)](docs/SDLC_AUDIT_REPORT.md)
-- [Viva Questions (30 Q&As)](docs/VIVA_QUESTIONS.md)
