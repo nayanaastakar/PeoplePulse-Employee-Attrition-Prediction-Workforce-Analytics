@@ -26,26 +26,27 @@ Open **http://localhost:8501** (or `--server.port 8502` if port 8501 is busy).
 - **Automated Tests (`pytest -v`)**: **5 / 5 PASSED** (`test_data_processing.py`, `test_model.py`, `test_prediction.py`).
 - **Dataset**: Clearly labeled 350-row synthetic HR dataset (`data/sample_employee_data.csv`) for demonstration.
 
-## 📸 Project & Agile Workspace Screenshots
-### 1. EMS Lists & Agile Sprints
-Organizes Software Development into 7 Lists and Agile Sprint Management (`Product Backlog`, `Sprint 01`, `Sprint 02`, `Sprint Retrospective`).
-![EMS Lists and Sprints](01_ems_lists_and_sprints.png)
+## 📸 Project Screenshots
+### 1. PeoplePulse – Overview Dashboard
+![PeoplePulse Overview](pp_01_overview.png)
 
-### 2. Bug Management & Production Incidents
-Tracks 10 software bugs (`New Bugs`) and 6 production incidents (`Production Incidents`) with severity, priority, and resolution notes.
-![Bugs and Incidents](02_bugs_and_incidents.png)
+### 2. PeoplePulse – Attrition Analysis
+![PeoplePulse Attrition Analysis](pp_02_attrition_analysis.png)
 
-### 3. Executive Dashboard & Automated Workflow Test
-Live ClickUp KPI cards (`Task List`, `Tasks by Status`, `Tasks by Priority`, `Open Bugs`) and ClickBot automation verification.
-![Dashboard and Workflow Test](03_dashboard_and_workflow_test.png)
+### 3. PeoplePulse – ML Intelligence & Model Comparison
+![PeoplePulse ML Intelligence](pp_03_ml_intelligence.png)
 
-### 4. Gantt, Workload & Incident Resolution
-Timeline dependencies, team capacity tracking, and verified incident resolution comments.
-![Gantt, Workload, and Incident Resolution](04_gantt_workload_and_inc_resolution.png)
+### 4. PeoplePulse – Employee Attrition Prediction
+![PeoplePulse Prediction](pp_04_prediction.png)
 
-### 5. Balanced Two-Member Team Assignments
-Verified ~50/50 task distribution across both project members.
-![Team Assignments Verified](05_team_assignments_verified.png)
+### 5. ClickUp – Sprint Retrospective
+![ClickUp Sprint Retrospective](pp_05_sprint_retrospective.png)
+
+### 6. ClickUp – IT Tickets
+![ClickUp IT Tickets](pp_06_it_tickets.png)
+
+### 7. ClickUp – Database Development Tasks
+![ClickUp Database Tasks](pp_07_database_tasks.png)
 
 ## 📚 Documentation
 - [Project Report](docs/PROJECT_REPORT.md)
