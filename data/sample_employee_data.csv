@@ -1,0 +1,351 @@
+Age,Department,JobRole,Gender,MonthlyIncome,JobSatisfaction,YearsAtCompany,WorkLifeBalance,OverTime,BusinessTravel,Attrition
+41,Engineering,DevOps Engineer,Female,10066,2,17,4,No,Travel_Rarely,No
+35,Research & Development,Laboratory Technician,Female,4418,1,4,1,No,Travel_Rarely,No
+41,Engineering,Software Engineer,Male,5079,2,5,3,No,Travel_Rarely,No
+58,Human Resources,HR Specialist,Male,8061,1,6,2,No,Travel_Frequently,No
+24,Sales,Sales Executive,Male,4616,2,3,1,Yes,Travel_Frequently,No
+59,Engineering,DevOps Engineer,Male,3213,3,3,4,No,Travel_Frequently,Yes
+39,Engineering,Software Engineer,Female,6072,2,6,1,No,Travel_Rarely,No
+51,Engineering,DevOps Engineer,Male,9824,1,17,1,No,Travel_Rarely,No
+38,Sales,Sales Representative,Female,2059,2,0,3,No,Travel_Rarely,No
+33,Research & Development,Laboratory Technician,Female,5568,3,5,4,Yes,Travel_Rarely,No
+51,Research & Development,Manager,Male,2978,1,1,1,Yes,Travel_Rarely,Yes
+48,Engineering,DevOps Engineer,Male,7701,1,11,3,Yes,Travel_Rarely,No
+27,Human Resources,HR Manager,Female,4763,4,5,3,Yes,Travel_Rarely,No
+48,Engineering,QA Engineer,Male,9553,1,15,4,No,Travel_Rarely,No
+50,Research & Development,Manager,Male,7832,2,11,1,No,Travel_Rarely,No
+36,Sales,Manager,Female,7507,1,15,4,No,Travel_Frequently,No
+57,Human Resources,HR Manager,Female,8500,1,12,3,No,Non-Travel,No
+46,Sales,Sales Representative,Female,5216,2,8,4,Yes,Travel_Rarely,No
+34,Engineering,Software Engineer,Male,7502,3,14,2,Yes,Non-Travel,No
+22,Human Resources,HR Manager,Male,3347,1,2,4,No,Travel_Rarely,No
+47,Engineering,Software Engineer,Male,10676,1,18,3,Yes,Non-Travel,No
+29,Research & Development,Manager,Male,5926,1,9,1,No,Non-Travel,No
+50,Engineering,QA Engineer,Male,8198,3,11,4,Yes,Travel_Rarely,Yes
+41,Engineering,Software Engineer,Female,7142,4,13,4,No,Travel_Frequently,No
+39,Engineering,QA Engineer,Male,4384,1,5,2,No,Non-Travel,Yes
+28,Sales,Sales Executive,Female,5574,2,8,3,Yes,Non-Travel,Yes
+49,Research & Development,Manager,Female,8308,2,13,2,Yes,Non-Travel,Yes
+28,Sales,Sales Executive,Female,6351,2,8,3,No,Travel_Rarely,Yes
+37,Sales,Sales Representative,Male,3843,1,5,4,Yes,Travel_Rarely,No
+53,Human Resources,HR Manager,Male,9902,1,15,4,No,Travel_Frequently,No
+56,Engineering,QA Engineer,Female,6607,3,9,1,No,Travel_Rarely,Yes
+59,Engineering,DevOps Engineer,Male,2147,2,3,4,Yes,Travel_Rarely,No
+58,Research & Development,Manager,Female,2087,2,3,2,No,Travel_Rarely,Yes
+43,Research & Development,Manager,Male,7439,2,11,3,No,Travel_Rarely,No
+29,Research & Development,Research Scientist,Male,5001,4,6,4,No,Travel_Rarely,No
+53,Sales,Manager,Female,3307,3,2,2,No,Travel_Frequently,No
+52,Sales,Manager,Female,6075,2,8,2,Yes,Travel_Rarely,Yes
+59,Research & Development,Laboratory Technician,Male,8553,1,13,2,Yes,Travel_Frequently,No
+46,Sales,Manager,Female,6053,4,6,4,No,Travel_Frequently,No
+27,Human Resources,HR Manager,Male,4650,4,7,2,No,Travel_Rarely,No
+41,Research & Development,Manager,Female,8195,1,15,2,Yes,Travel_Rarely,Yes
+39,Engineering,QA Engineer,Female,6016,4,10,2,Yes,Travel_Rarely,No
+54,Engineering,DevOps Engineer,Female,10860,3,18,1,No,Non-Travel,No
+36,Research & Development,Research Scientist,Female,7220,1,8,2,No,Travel_Frequently,No
+34,Engineering,QA Engineer,Male,3012,4,2,1,Yes,Travel_Rarely,Yes
+25,Engineering,DevOps Engineer,Female,2000,1,0,1,No,Travel_Rarely,Yes
+53,Research & Development,Laboratory Technician,Male,9066,1,18,3,No,Travel_Rarely,No
+50,Research & Development,Research Scientist,Male,10300,1,19,1,No,Travel_Rarely,No
+23,Human Resources,HR Specialist,Male,3348,2,3,3,Yes,Non-Travel,Yes
+38,Sales,Sales Executive,Male,3032,3,2,4,Yes,Travel_Frequently,Yes
+40,Sales,Manager,Female,4785,2,5,3,No,Travel_Rarely,No
+39,Sales,Sales Executive,Male,2219,1,0,2,No,Non-Travel,No
+56,Engineering,Software Engineer,Male,3894,1,1,1,No,Travel_Rarely,Yes
+27,Human Resources,HR Manager,Male,3692,4,4,4,No,Non-Travel,No
+33,Engineering,DevOps Engineer,Female,6674,4,11,4,No,Travel_Rarely,No
+28,Engineering,DevOps Engineer,Female,3381,4,1,3,No,Travel_Rarely,Yes
+31,Research & Development,Manager,Female,6068,1,11,1,No,Non-Travel,No
+56,Human Resources,HR Specialist,Male,6901,4,9,1,No,Travel_Rarely,No
+57,Sales,Sales Executive,Male,4842,3,5,2,No,Travel_Frequently,No
+23,Sales,Manager,Female,3717,3,3,1,Yes,Non-Travel,Yes
+46,Human Resources,HR Specialist,Female,10679,1,15,4,No,Travel_Rarely,No
+30,Research & Development,Laboratory Technician,Female,4640,4,6,1,No,Travel_Rarely,No
+29,Human Resources,HR Manager,Female,4354,2,0,2,Yes,Travel_Frequently,Yes
+33,Engineering,QA Engineer,Female,2747,1,1,4,No,Travel_Rarely,Yes
+29,Human Resources,HR Specialist,Female,5401,1,9,4,Yes,Travel_Rarely,Yes
+40,Human Resources,HR Manager,Male,3463,2,2,1,Yes,Travel_Rarely,Yes
+59,Human Resources,HR Manager,Male,6931,1,12,2,No,Travel_Frequently,No
+44,Research & Development,Laboratory Technician,Male,4973,2,7,3,Yes,Travel_Rarely,No
+49,Sales,Sales Executive,Male,9607,2,15,3,No,Travel_Rarely,No
+40,Research & Development,Laboratory Technician,Male,3450,4,1,4,No,Travel_Frequently,Yes
+22,Sales,Sales Representative,Female,2840,1,2,4,No,Travel_Rarely,No
+25,Research & Development,Manager,Male,5639,3,5,4,Yes,Travel_Frequently,Yes
+32,Engineering,Software Engineer,Male,7142,4,8,1,Yes,Travel_Rarely,Yes
+31,Sales,Manager,Male,5593,4,4,1,Yes,Non-Travel,Yes
+53,Sales,Manager,Male,11526,4,19,3,Yes,Travel_Frequently,No
+54,Research & Development,Manager,Male,6427,1,6,1,No,Travel_Rarely,No
+54,Research & Development,Laboratory Technician,Male,4857,4,9,2,No,Non-Travel,No
+46,Human Resources,HR Specialist,Female,5364,4,7,1,Yes,Travel_Rarely,No
+43,Human Resources,HR Specialist,Female,3520,2,4,4,No,Travel_Rarely,Yes
+46,Engineering,QA Engineer,Male,6207,2,8,1,No,Travel_Rarely,No
+37,Human Resources,HR Manager,Female,3336,3,3,1,Yes,Travel_Frequently,Yes
+47,Research & Development,Laboratory Technician,Female,2350,2,0,1,Yes,Travel_Rarely,Yes
+52,Engineering,Software Engineer,Female,6444,2,5,1,No,Travel_Rarely,No
+50,Sales,Sales Executive,Male,3247,4,2,3,No,Travel_Rarely,No
+45,Sales,Sales Representative,Female,6472,4,8,2,Yes,Travel_Rarely,No
+24,Sales,Sales Representative,Male,4091,2,4,4,No,Travel_Rarely,Yes
+49,Engineering,Software Engineer,Male,3918,4,3,2,No,Travel_Rarely,No
+35,Research & Development,Manager,Male,2505,2,0,3,No,Travel_Rarely,No
+50,Sales,Sales Representative,Female,3803,4,2,3,Yes,Travel_Rarely,No
+42,Research & Development,Research Scientist,Male,8049,3,10,3,Yes,Travel_Rarely,No
+55,Sales,Sales Executive,Male,6233,2,5,4,No,Travel_Rarely,Yes
+34,Human Resources,HR Specialist,Male,6829,1,9,1,No,Travel_Frequently,No
+57,Research & Development,Manager,Male,3031,3,0,3,No,Travel_Rarely,No
+54,Research & Development,Manager,Female,4164,2,6,4,No,Travel_Rarely,No
+34,Research & Development,Laboratory Technician,Male,6021,1,8,4,Yes,Travel_Rarely,Yes
+40,Human Resources,HR Specialist,Male,6946,1,8,3,No,Travel_Rarely,No
+42,Research & Development,Manager,Male,8229,4,11,3,No,Travel_Rarely,No
+51,Sales,Sales Representative,Male,9440,1,15,4,No,Travel_Frequently,No
+48,Sales,Sales Executive,Male,7348,4,9,3,No,Travel_Rarely,No
+54,Engineering,DevOps Engineer,Female,10142,4,16,4,No,Travel_Rarely,No
+36,Engineering,Software Engineer,Male,8080,1,10,1,No,Travel_Rarely,No
+41,Human Resources,HR Specialist,Male,5010,3,5,2,No,Travel_Rarely,Yes
+38,Research & Development,Laboratory Technician,Female,3980,3,4,1,No,Travel_Rarely,No
+56,Engineering,QA Engineer,Female,5502,2,6,1,No,Travel_Rarely,No
+33,Engineering,QA Engineer,Male,4812,3,11,2,Yes,Travel_Rarely,Yes
+44,Engineering,QA Engineer,Male,4645,2,4,1,Yes,Travel_Rarely,Yes
+26,Research & Development,Laboratory Technician,Male,2000,2,6,2,Yes,Travel_Frequently,Yes
+54,Research & Development,Research Scientist,Female,4999,2,9,2,No,Non-Travel,Yes
+36,Sales,Sales Representative,Male,10107,4,16,3,No,Travel_Rarely,No
+34,Engineering,QA Engineer,Male,8780,3,13,4,No,Travel_Rarely,No
+44,Research & Development,Research Scientist,Female,4154,2,6,4,No,Travel_Frequently,No
+40,Sales,Manager,Male,3659,4,4,2,No,Travel_Rarely,No
+54,Research & Development,Manager,Male,10033,4,14,2,No,Travel_Frequently,No
+42,Human Resources,HR Specialist,Female,4764,4,6,4,Yes,Travel_Rarely,No
+41,Sales,Manager,Male,6319,3,4,1,No,Non-Travel,Yes
+25,Engineering,QA Engineer,Female,4748,2,5,3,No,Non-Travel,No
+22,Engineering,Software Engineer,Female,3767,4,2,2,No,Travel_Rarely,No
+37,Engineering,Software Engineer,Male,3955,2,0,1,Yes,Travel_Rarely,Yes
+59,Research & Development,Laboratory Technician,Female,6668,2,9,3,No,Travel_Rarely,No
+56,Human Resources,HR Manager,Female,5648,2,9,2,No,Travel_Rarely,No
+45,Human Resources,HR Specialist,Female,10051,4,17,1,No,Travel_Rarely,Yes
+45,Human Resources,HR Manager,Male,8768,3,14,3,No,Non-Travel,No
+36,Sales,Sales Executive,Male,2622,2,3,1,No,Travel_Rarely,Yes
+28,Research & Development,Laboratory Technician,Male,3620,2,3,3,No,Travel_Rarely,No
+22,Sales,Sales Representative,Female,2732,2,2,1,No,Travel_Frequently,Yes
+34,Research & Development,Research Scientist,Male,3332,3,0,2,No,Travel_Rarely,No
+34,Research & Development,Manager,Female,5231,2,6,4,No,Travel_Rarely,Yes
+29,Sales,Manager,Female,3145,3,2,1,Yes,Non-Travel,Yes
+31,Sales,Manager,Female,2404,2,0,4,No,Travel_Rarely,Yes
+22,Human Resources,HR Specialist,Male,3601,2,2,3,No,Travel_Rarely,Yes
+45,Sales,Sales Executive,Male,3505,4,1,4,Yes,Travel_Rarely,No
+57,Engineering,Software Engineer,Female,2000,2,0,1,No,Non-Travel,No
+48,Human Resources,HR Specialist,Male,9663,1,18,3,No,Travel_Rarely,No
+39,Research & Development,Research Scientist,Male,4844,2,3,4,No,Travel_Rarely,No
+37,Human Resources,HR Manager,Female,9329,3,16,4,No,Travel_Rarely,No
+33,Sales,Manager,Female,2000,1,0,1,No,Travel_Rarely,Yes
+27,Engineering,QA Engineer,Female,4249,2,3,4,No,Non-Travel,No
+44,Research & Development,Research Scientist,Female,3817,1,2,1,No,Travel_Rarely,Yes
+43,Engineering,Software Engineer,Male,7422,3,14,3,No,Non-Travel,No
+22,Sales,Manager,Male,3607,3,2,2,No,Travel_Rarely,Yes
+37,Research & Development,Research Scientist,Male,7212,4,9,3,No,Travel_Rarely,Yes
+32,Research & Development,Laboratory Technician,Male,4637,2,4,3,Yes,Non-Travel,Yes
+28,Engineering,QA Engineer,Female,3519,4,1,1,Yes,Travel_Rarely,No
+48,Human Resources,HR Specialist,Male,6186,1,11,3,No,Travel_Rarely,No
+41,Research & Development,Research Scientist,Female,4598,4,4,4,No,Non-Travel,No
+46,Research & Development,Research Scientist,Female,7178,3,11,2,No,Travel_Rarely,Yes
+49,Research & Development,Research Scientist,Female,7915,4,13,2,Yes,Travel_Rarely,No
+59,Research & Development,Research Scientist,Male,10484,4,16,4,No,Non-Travel,No
+52,Research & Development,Manager,Male,7881,3,9,1,No,Travel_Rarely,No
+45,Sales,Sales Representative,Female,4115,2,0,2,Yes,Travel_Rarely,Yes
+55,Engineering,QA Engineer,Female,5933,3,5,3,No,Travel_Rarely,No
+40,Engineering,QA Engineer,Male,10051,4,17,2,No,Travel_Rarely,No
+59,Sales,Manager,Male,7317,4,10,4,Yes,Travel_Rarely,No
+50,Human Resources,HR Specialist,Female,8590,4,12,2,No,Travel_Frequently,No
+46,Sales,Sales Executive,Female,6659,1,9,4,Yes,Travel_Rarely,No
+56,Human Resources,HR Manager,Male,3968,3,3,1,No,Travel_Frequently,Yes
+41,Research & Development,Research Scientist,Male,10891,1,17,3,No,Travel_Rarely,No
+49,Human Resources,HR Specialist,Female,9197,3,15,3,No,Travel_Rarely,No
+32,Engineering,QA Engineer,Female,7244,4,12,1,Yes,Travel_Rarely,No
+58,Engineering,QA Engineer,Female,9777,1,17,1,No,Travel_Frequently,No
+45,Sales,Manager,Male,5321,3,5,3,No,Travel_Rarely,No
+51,Engineering,QA Engineer,Male,4753,4,5,3,Yes,Travel_Rarely,No
+39,Sales,Sales Executive,Female,4606,4,4,3,Yes,Non-Travel,No
+54,Sales,Manager,Female,11203,2,18,1,Yes,Travel_Rarely,No
+24,Human Resources,HR Manager,Female,3963,1,4,3,No,Travel_Rarely,No
+26,Research & Development,Manager,Male,5881,4,6,4,No,Non-Travel,Yes
+41,Engineering,QA Engineer,Male,11391,4,19,1,No,Travel_Rarely,No
+49,Engineering,QA Engineer,Male,6789,3,12,2,No,Travel_Rarely,Yes
+52,Research & Development,Laboratory Technician,Male,11898,4,18,2,No,Travel_Rarely,No
+38,Engineering,Software Engineer,Female,10149,1,18,4,No,Travel_Rarely,Yes
+46,Research & Development,Laboratory Technician,Male,2000,3,1,2,No,Travel_Rarely,No
+43,Research & Development,Research Scientist,Female,4709,1,7,2,No,Travel_Frequently,Yes
+58,Research & Development,Research Scientist,Female,7881,4,14,3,Yes,Travel_Rarely,No
+46,Engineering,Software Engineer,Female,9747,3,16,1,No,Travel_Frequently,No
+37,Sales,Manager,Female,3154,4,2,4,No,Non-Travel,No
+58,Sales,Sales Representative,Male,4897,3,6,4,No,Travel_Rarely,No
+26,Research & Development,Laboratory Technician,Female,5758,1,6,3,No,Travel_Frequently,No
+59,Engineering,QA Engineer,Male,9556,1,15,3,Yes,Travel_Frequently,No
+27,Engineering,DevOps Engineer,Male,3684,2,2,3,No,Non-Travel,No
+32,Engineering,DevOps Engineer,Male,8269,3,12,4,No,Travel_Rarely,No
+53,Engineering,Software Engineer,Male,5305,1,5,4,No,Travel_Rarely,Yes
+49,Engineering,QA Engineer,Female,2403,4,4,2,No,Travel_Rarely,No
+58,Research & Development,Laboratory Technician,Male,6672,1,10,2,Yes,Travel_Rarely,Yes
+50,Research & Development,Research Scientist,Male,4138,2,8,3,Yes,Travel_Rarely,No
+46,Engineering,QA Engineer,Male,7932,1,12,1,Yes,Travel_Rarely,No
+35,Human Resources,HR Manager,Male,5196,2,6,4,Yes,Travel_Rarely,Yes
+22,Research & Development,Research Scientist,Female,4341,2,2,4,Yes,Non-Travel,No
+26,Sales,Sales Executive,Male,4019,1,1,3,No,Travel_Rarely,Yes
+33,Engineering,Software Engineer,Female,8532,3,13,2,Yes,Travel_Rarely,No
+23,Research & Development,Research Scientist,Male,2050,4,0,2,Yes,Travel_Rarely,Yes
+41,Engineering,Software Engineer,Female,9237,4,14,2,No,Travel_Rarely,No
+51,Sales,Manager,Male,4725,2,6,3,No,Travel_Rarely,Yes
+58,Sales,Sales Representative,Male,5649,4,7,4,No,Travel_Rarely,No
+40,Engineering,QA Engineer,Male,3388,4,0,3,No,Travel_Rarely,No
+55,Sales,Manager,Female,8298,4,14,4,No,Travel_Rarely,No
+59,Sales,Sales Representative,Female,4575,2,3,4,No,Travel_Rarely,No
+54,Human Resources,HR Manager,Male,8960,4,13,3,No,Travel_Rarely,No
+39,Engineering,Software Engineer,Female,7941,3,14,2,No,Travel_Rarely,No
+34,Sales,Sales Executive,Female,9677,1,14,3,No,Travel_Rarely,No
+59,Research & Development,Laboratory Technician,Male,9429,2,14,2,No,Travel_Rarely,No
+31,Engineering,Software Engineer,Male,5292,3,6,3,No,Travel_Rarely,Yes
+37,Engineering,Software Engineer,Female,8114,1,14,4,Yes,Travel_Rarely,No
+24,Research & Development,Research Scientist,Female,3527,2,4,2,No,Travel_Frequently,Yes
+52,Sales,Manager,Female,4716,4,6,3,Yes,Non-Travel,No
+46,Sales,Sales Representative,Male,3888,1,2,1,Yes,Non-Travel,Yes
+25,Sales,Manager,Male,3890,2,5,3,Yes,Travel_Rarely,Yes
+30,Sales,Sales Representative,Male,3794,1,2,2,No,Travel_Rarely,No
+43,Human Resources,HR Specialist,Male,6332,3,11,2,No,Travel_Rarely,No
+42,Sales,Sales Representative,Female,4116,1,4,3,No,Travel_Frequently,Yes
+52,Research & Development,Research Scientist,Male,3499,4,2,1,No,Travel_Frequently,Yes
+32,Human Resources,HR Manager,Male,10101,1,12,3,Yes,Travel_Frequently,No
+57,Human Resources,HR Specialist,Male,2160,4,2,3,No,Non-Travel,No
+38,Sales,Sales Representative,Male,9675,4,13,2,No,Travel_Rarely,No
+53,Engineering,QA Engineer,Female,8485,4,13,1,Yes,Travel_Frequently,No
+31,Engineering,DevOps Engineer,Male,3320,4,1,2,No,Travel_Frequently,Yes
+23,Engineering,DevOps Engineer,Female,3957,1,3,1,No,Travel_Rarely,Yes
+24,Sales,Sales Representative,Male,4700,4,4,2,Yes,Non-Travel,Yes
+36,Sales,Manager,Male,6862,3,10,3,No,Travel_Rarely,No
+58,Engineering,Software Engineer,Male,4709,4,2,1,Yes,Non-Travel,No
+23,Research & Development,Laboratory Technician,Female,3439,4,3,3,No,Travel_Frequently,No
+36,Research & Development,Manager,Male,5769,3,5,1,No,Travel_Rarely,Yes
+26,Research & Development,Laboratory Technician,Male,2000,2,0,4,No,Travel_Frequently,Yes
+57,Human Resources,HR Specialist,Female,10546,1,18,3,No,Travel_Rarely,No
+47,Engineering,Software Engineer,Female,2000,1,0,2,Yes,Travel_Frequently,Yes
+50,Research & Development,Research Scientist,Male,7860,2,11,3,No,Travel_Frequently,No
+49,Engineering,QA Engineer,Female,12351,4,19,1,No,Travel_Rarely,No
+46,Sales,Sales Representative,Female,7380,3,11,1,No,Non-Travel,No
+51,Human Resources,HR Specialist,Male,7273,2,11,4,Yes,Travel_Rarely,No
+22,Human Resources,HR Specialist,Female,2397,1,2,4,No,Travel_Rarely,No
+54,Sales,Sales Representative,Male,3194,3,2,1,No,Travel_Rarely,No
+50,Sales,Sales Representative,Male,6016,3,11,2,Yes,Travel_Rarely,No
+50,Research & Development,Manager,Female,9328,4,17,1,Yes,Travel_Rarely,No
+36,Engineering,Software Engineer,Male,3154,3,1,2,No,Travel_Rarely,Yes
+52,Human Resources,HR Manager,Female,11337,3,17,2,No,Travel_Rarely,No
+36,Engineering,DevOps Engineer,Female,8628,4,8,2,Yes,Travel_Rarely,Yes
+23,Engineering,QA Engineer,Male,3322,2,3,3,No,Non-Travel,No
+56,Research & Development,Research Scientist,Male,5142,4,3,1,No,Travel_Rarely,No
+30,Engineering,Software Engineer,Male,7219,2,10,4,No,Non-Travel,No
+25,Sales,Sales Representative,Female,3714,1,3,3,No,Travel_Rarely,No
+45,Sales,Sales Representative,Male,5139,2,5,4,No,Travel_Rarely,No
+30,Engineering,QA Engineer,Male,7056,1,10,1,No,Travel_Rarely,Yes
+54,Engineering,DevOps Engineer,Female,3049,1,1,3,No,Travel_Rarely,Yes
+38,Sales,Manager,Female,5733,4,8,4,No,Travel_Rarely,No
+22,Research & Development,Laboratory Technician,Female,2142,4,2,1,No,Travel_Rarely,No
+58,Human Resources,HR Specialist,Male,2011,1,2,4,No,Travel_Rarely,No
+41,Engineering,Software Engineer,Female,5338,4,5,2,No,Travel_Rarely,Yes
+31,Human Resources,HR Manager,Female,4951,1,6,4,Yes,Travel_Rarely,No
+47,Research & Development,Research Scientist,Female,7814,2,13,2,No,Travel_Rarely,No
+42,Research & Development,Manager,Male,11058,3,19,4,No,Travel_Frequently,No
+23,Research & Development,Research Scientist,Female,4565,2,3,1,No,Travel_Rarely,No
+50,Human Resources,HR Specialist,Male,4012,3,3,2,No,Non-Travel,Yes
+37,Engineering,Software Engineer,Female,2000,4,0,2,No,Travel_Frequently,No
+48,Research & Development,Laboratory Technician,Male,4054,1,1,1,No,Non-Travel,Yes
+56,Sales,Sales Representative,Male,8871,1,11,2,No,Travel_Frequently,Yes
+45,Sales,Manager,Female,4295,4,3,2,Yes,Travel_Rarely,No
+47,Engineering,DevOps Engineer,Female,5176,3,4,1,Yes,Travel_Rarely,No
+31,Engineering,DevOps Engineer,Female,8568,3,11,3,Yes,Travel_Rarely,No
+31,Sales,Sales Representative,Male,8467,2,11,3,Yes,Travel_Frequently,No
+37,Sales,Manager,Female,10253,2,16,4,No,Travel_Rarely,No
+54,Human Resources,HR Specialist,Male,5289,3,5,3,No,Travel_Rarely,No
+41,Sales,Sales Executive,Female,8368,3,12,1,No,Non-Travel,No
+35,Engineering,DevOps Engineer,Female,6912,1,12,1,Yes,Travel_Rarely,No
+51,Research & Development,Manager,Female,4481,3,3,2,No,Travel_Rarely,Yes
+54,Sales,Sales Executive,Female,6230,3,11,2,Yes,Travel_Frequently,Yes
+56,Engineering,QA Engineer,Female,6285,1,10,1,No,Travel_Rarely,Yes
+33,Sales,Sales Representative,Female,6823,2,7,4,Yes,Travel_Rarely,No
+48,Research & Development,Laboratory Technician,Male,10006,4,15,3,No,Travel_Frequently,No
+44,Sales,Sales Executive,Male,9689,3,13,3,No,Travel_Rarely,No
+39,Sales,Manager,Male,6755,1,10,1,No,Travel_Rarely,No
+37,Sales,Sales Executive,Female,7763,1,14,4,No,Travel_Rarely,No
+26,Sales,Sales Executive,Female,4984,3,6,1,No,Travel_Frequently,No
+32,Sales,Sales Representative,Male,7542,2,11,2,Yes,Travel_Rarely,Yes
+42,Sales,Sales Representative,Male,4821,4,5,2,No,Non-Travel,No
+55,Human Resources,HR Specialist,Male,10270,3,15,4,No,Non-Travel,No
+54,Human Resources,HR Specialist,Male,8475,4,14,2,No,Travel_Rarely,No
+29,Research & Development,Research Scientist,Male,6867,1,9,1,No,Travel_Rarely,No
+47,Research & Development,Research Scientist,Female,2510,2,2,2,No,Travel_Rarely,No
+25,Research & Development,Laboratory Technician,Female,5155,1,5,2,Yes,Travel_Frequently,Yes
+47,Engineering,DevOps Engineer,Male,10603,3,18,1,Yes,Travel_Rarely,Yes
+34,Engineering,DevOps Engineer,Male,6325,1,10,1,Yes,Travel_Rarely,Yes
+39,Sales,Sales Representative,Female,10388,2,18,1,Yes,Travel_Rarely,No
+49,Sales,Manager,Female,2334,2,0,2,No,Non-Travel,Yes
+38,Sales,Sales Representative,Female,2257,1,0,2,No,Travel_Rarely,Yes
+52,Sales,Sales Representative,Male,10844,1,15,2,No,Non-Travel,No
+42,Human Resources,HR Manager,Male,5561,3,7,3,No,Travel_Rarely,No
+59,Research & Development,Laboratory Technician,Male,6780,4,10,1,No,Non-Travel,No
+46,Sales,Sales Representative,Female,4212,1,8,4,No,Travel_Rarely,No
+33,Research & Development,Research Scientist,Female,5295,2,8,4,No,Travel_Rarely,No
+51,Research & Development,Research Scientist,Female,10363,1,18,1,Yes,Non-Travel,No
+37,Sales,Manager,Male,2333,4,1,2,No,Non-Travel,No
+42,Engineering,DevOps Engineer,Male,10494,2,15,1,No,Travel_Rarely,No
+27,Sales,Sales Representative,Female,5502,4,7,2,No,Travel_Rarely,Yes
+26,Engineering,Software Engineer,Female,6360,1,6,2,No,Travel_Rarely,No
+43,Sales,Sales Representative,Female,5706,1,7,1,No,Travel_Rarely,Yes
+29,Engineering,DevOps Engineer,Male,3884,3,3,1,No,Travel_Rarely,Yes
+59,Engineering,DevOps Engineer,Male,8270,3,13,2,No,Non-Travel,No
+54,Engineering,DevOps Engineer,Male,6553,4,9,3,No,Travel_Rarely,No
+48,Engineering,DevOps Engineer,Female,4947,4,2,2,Yes,Travel_Frequently,No
+49,Engineering,QA Engineer,Female,3562,4,7,4,No,Travel_Rarely,No
+44,Human Resources,HR Manager,Female,9249,3,19,2,No,Travel_Rarely,No
+24,Engineering,QA Engineer,Male,3811,2,4,4,No,Travel_Frequently,No
+36,Sales,Manager,Female,3863,2,3,1,No,Travel_Rarely,Yes
+40,Research & Development,Laboratory Technician,Male,8971,1,13,3,No,Travel_Frequently,No
+56,Research & Development,Manager,Female,4276,2,3,4,No,Travel_Rarely,No
+30,Engineering,Software Engineer,Female,6654,2,10,1,No,Non-Travel,No
+40,Research & Development,Manager,Female,11067,1,17,4,No,Travel_Frequently,No
+35,Research & Development,Manager,Female,10177,1,15,2,No,Non-Travel,No
+27,Human Resources,HR Manager,Female,5816,3,7,2,Yes,Travel_Rarely,Yes
+25,Research & Development,Manager,Male,5166,2,4,3,Yes,Travel_Rarely,Yes
+35,Sales,Sales Representative,Male,4545,4,4,3,No,Travel_Rarely,No
+25,Research & Development,Research Scientist,Female,4245,2,5,1,No,Travel_Rarely,Yes
+24,Research & Development,Manager,Female,4928,4,4,4,Yes,Travel_Rarely,No
+35,Sales,Sales Executive,Male,9350,3,15,3,No,Travel_Rarely,No
+29,Research & Development,Research Scientist,Female,6551,1,9,4,No,Travel_Rarely,No
+43,Research & Development,Laboratory Technician,Male,9226,1,12,2,Yes,Travel_Rarely,No
+22,Research & Development,Manager,Female,2000,3,2,3,No,Travel_Rarely,Yes
+33,Research & Development,Laboratory Technician,Male,6624,3,12,2,Yes,Travel_Rarely,Yes
+39,Human Resources,HR Specialist,Female,4582,2,7,4,No,Travel_Rarely,No
+58,Research & Development,Research Scientist,Male,5773,3,8,4,Yes,Travel_Rarely,No
+46,Engineering,Software Engineer,Male,6771,4,10,4,Yes,Travel_Rarely,No
+55,Engineering,Software Engineer,Female,2000,2,1,3,Yes,Travel_Rarely,Yes
+35,Research & Development,Research Scientist,Female,7913,1,14,4,No,Travel_Rarely,No
+39,Research & Development,Manager,Male,7575,2,13,2,Yes,Travel_Frequently,Yes
+37,Research & Development,Manager,Female,11012,4,14,2,No,Travel_Rarely,No
+55,Engineering,QA Engineer,Male,8622,4,10,4,Yes,Travel_Rarely,Yes
+58,Human Resources,HR Specialist,Male,8879,4,15,1,No,Non-Travel,No
+58,Engineering,Software Engineer,Male,10273,4,18,3,No,Travel_Rarely,No
+50,Research & Development,Research Scientist,Male,6416,1,11,1,No,Non-Travel,No
+41,Human Resources,HR Manager,Female,4383,2,8,3,Yes,Travel_Frequently,Yes
+42,Research & Development,Laboratory Technician,Female,3295,1,2,2,No,Travel_Rarely,No
+59,Engineering,DevOps Engineer,Male,8352,1,15,2,No,Travel_Rarely,No
+32,Sales,Sales Executive,Male,7824,4,12,2,Yes,Travel_Frequently,No
+35,Human Resources,HR Manager,Female,6910,4,13,2,Yes,Non-Travel,Yes
+56,Engineering,Software Engineer,Female,9464,1,17,2,No,Travel_Rarely,Yes
+36,Sales,Sales Executive,Male,9834,3,16,2,No,Travel_Rarely,No
+30,Human Resources,HR Manager,Male,7330,3,10,3,Yes,Travel_Rarely,Yes
+43,Sales,Manager,Male,7376,1,10,4,Yes,Travel_Rarely,Yes
+34,Engineering,Software Engineer,Male,2000,4,1,3,No,Travel_Frequently,Yes
+55,Sales,Sales Representative,Female,3269,4,0,3,No,Travel_Rarely,No
+56,Engineering,QA Engineer,Female,3580,3,4,4,No,Travel_Frequently,Yes
+33,Sales,Manager,Female,6670,3,8,4,No,Non-Travel,Yes
+42,Engineering,QA Engineer,Female,8790,2,14,1,No,Travel_Rarely,No
+59,Engineering,DevOps Engineer,Male,5311,4,9,3,No,Travel_Rarely,No
+50,Human Resources,HR Specialist,Female,2215,2,0,1,No,Travel_Frequently,No
+30,Engineering,QA Engineer,Female,4629,4,4,1,No,Travel_Frequently,No
+44,Engineering,Software Engineer,Female,11602,1,19,4,Yes,Non-Travel,Yes
+45,Engineering,Software Engineer,Male,10923,1,19,1,Yes,Travel_Rarely,No
+46,Research & Development,Laboratory Technician,Female,7029,4,7,4,No,Travel_Rarely,No
+22,Human Resources,HR Manager,Male,4307,2,2,4,No,Travel_Rarely,No
+33,Sales,Sales Executive,Female,8119,2,13,4,Yes,Non-Travel,Yes
